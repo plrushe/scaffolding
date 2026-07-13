@@ -1,0 +1,1 @@
+import { CandidateCard } from "@/components/candidates/CandidateCard"; import { mockCandidates } from "@/data/mock-candidates"; export default function Page(){return <main className="grid">{mockCandidates.map(c=><CandidateCard key={c.id} candidate={c}/>)}</main>}

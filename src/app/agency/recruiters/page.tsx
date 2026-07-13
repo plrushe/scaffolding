@@ -1,0 +1,2 @@
+import { PlaceholderTable } from "@/components/ui/PlaceholderTable"; import { mockRecruiterPerformance } from "@/data/mock-recruiters";
+export default function Page(){return <main><button disabled>Add recruiter</button><PlaceholderTable headers={["Recruiter","Active jobs","Applications","Interviews","Offers","Placements","Status","Controls"]} rows={mockRecruiterPerformance.map(r=>[r.recruiterName,r.activeJobs,r.applicationsReceived,r.interviewsArranged,r.offersMade,r.placementsCompleted,r.status,"View · Suspend · Remove"])}/></main>}

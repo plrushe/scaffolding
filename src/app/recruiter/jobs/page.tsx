@@ -1,0 +1,2 @@
+import Link from "next/link"; import { PlaceholderTable } from "@/components/ui/PlaceholderTable"; import { mockJobs } from "@/data/mock-jobs";
+export default function Page(){return <main><Link className="button" href="/recruiter/jobs/new">Create job</Link><PlaceholderTable headers={["Title","Location","Status","Applications","Created","Actions"]} rows={mockJobs.slice(0,4).map(j=>[j.title,`${j.city}, ${j.country}`,j.status,j.applications??0,j.createdAt,<Link key={j.id} href="/recruiter/applications">View applications</Link>])}/></main>}

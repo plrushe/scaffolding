@@ -1,0 +1,1 @@
+export default function Page(){const docs=["CV","Passport","Degree certificate","Teaching qualification","Police check","Medical documents","References"];return <main className="grid">{docs.map(d=><article className="card" key={d}><h2>{d}</h2><p className="muted">Upload placeholder. File storage is not implemented.</p><button disabled>Upload</button></article>)}</main>}

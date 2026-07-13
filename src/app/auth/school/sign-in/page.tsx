@@ -1,0 +1,2 @@
+import Link from "next/link"; import { PublicNav } from "@/components/navigation/PublicNav";
+export default function SignIn(){return <><PublicNav/><main className="container"><form className="card"><h1>School sign in</h1><label>Email<input type="email"/></label><label>Password<input type="password"/></label><p className="muted">TODO: connect this placeholder form to Supabase authentication.</p><Link className="button" href="/school/dashboard">Sign in to demo dashboard</Link></form></main></>}

@@ -1,0 +1,1 @@
+import { FormSection } from "@/components/forms/FormSection"; export default function Page(){return <FormSection title="School profile" fields={["School name","School type","Country","City","Description","Website","Student age groups","Curriculum","Number of teachers","Benefits","Verification status"]}/>}

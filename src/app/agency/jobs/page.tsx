@@ -1,0 +1,1 @@
+import { PlaceholderTable } from "@/components/ui/PlaceholderTable"; import { mockJobs } from "@/data/mock-jobs"; export default function Page(){return <PlaceholderTable headers={["Job","Location","Employer","Applications"]} rows={mockJobs.map(j=>[j.title,`${j.city}, ${j.country}`,j.employerName,j.applications??0])}/>}

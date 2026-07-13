@@ -1,0 +1,11 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">TeachRoute icon</title>
+  <desc id="desc">A stylised T shaped route with a map pin and check mark.</desc>
+  <rect width="512" height="512" rx="96" fill="#FFFFFF"/>
+  <path d="M94 116c0-15 12-27 27-27h266c-16 29-19 57-9 83H274c-36 0-50 17-50 43v45c-31 4-61 12-90 24v-91h-13c-15 0-27-12-27-27v-50Z" fill="#06245D"/>
+  <path d="M142 386c-54-77 25-141 119-174 57-21 122-25 171-74l28 40c-61 58-140 58-200 89-55 28-71 72-16 124H142Z" fill="#1266E3"/>
+  <path d="M428 232c0 0-62-82-62-132 0-42 34-76 76-76s76 34 76 76c0 50-62 132-62 132a18 18 0 0 1-28 0Z" fill="#F6A623" transform="translate(-40 38) scale(.86)"/>
+  <circle cx="340" cy="121" r="31" fill="white"/>
+  <path d="m326 120 11 11 24-27" stroke="#12B76A" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164 344c-23-42-9-78 31-108 36-27 88-36 126-57" stroke="#FFC247" stroke-width="15" stroke-linecap="round" stroke-dasharray="28 24"/>
+</svg>
