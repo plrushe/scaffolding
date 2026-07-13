@@ -9,6 +9,7 @@ TeachRoute is an all-in-one recruitment platform scaffold for international teac
 - React
 - Supabase JavaScript/SSR clients
 - Responsive CSS without a component framework
+- TeachRoute SVG logo and icon assets under `public/brand`
 
 ## Local setup
 
