@@ -1,0 +1,1 @@
+import { FormSection } from "@/components/forms/FormSection"; export default function Page(){return <FormSection title="School settings" fields={["Account settings","Hiring team","Email preferences","Delete account"]}/>}

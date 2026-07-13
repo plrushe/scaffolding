@@ -1,0 +1,1 @@
+import Link from "next/link"; import { JobCard } from "@/components/jobs/JobCard"; import { mockJobs } from "@/data/mock-jobs"; export default function Page(){return <main><Link className="button" href="/school/jobs/new">Create school job</Link><div className="grid">{mockJobs.filter(j=>j.employerType==="school").map(j=><JobCard key={j.id} job={j}/>)}</div></main>}

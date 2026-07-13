@@ -1,0 +1,2 @@
+import type { SchoolProfile } from "@/types";
+export const mockSchools: SchoolProfile[] = [{id:"s1",name:"Sakura International School",schoolType:"International school",country:"Japan",city:"Tokyo",description:"Bilingual K-12 school with inquiry-based learning.",website:"https://example.edu",ageGroups:["Primary","Middle school"],curriculum:"IB / Japanese bilingual",numberOfTeachers:82,benefits:["Housing allowance","Flights"],verified:true}];

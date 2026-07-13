@@ -1,0 +1,1 @@
+import { FormSection } from "@/components/forms/FormSection"; export default function Page(){return <FormSection title="Agency profile" fields={["Agency name","Country","City","Description","Website","Verification status"]}/>}

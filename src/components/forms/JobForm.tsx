@@ -1,0 +1,2 @@
+import { FormSection } from "./FormSection";
+export function JobForm() { return <form className="stack"><FormSection title="Job details" fields={["Job title","School","Country","City","Salary","Currency","Contract type","Start date","Application deadline"]}/><section className="card"><h2>Description and requirements</h2><label>Job description<textarea /></label><label>Requirements<textarea /></label><label>Benefits<textarea /></label><button disabled>Create draft job</button></section></form>; }

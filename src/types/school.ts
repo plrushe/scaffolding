@@ -1,0 +1,1 @@
+export interface SchoolProfile { id:string; name:string; schoolType:string; country:string; city:string; description:string; website?:string; ageGroups:string[]; curriculum:string; numberOfTeachers:number; benefits:string[]; verified:boolean; }

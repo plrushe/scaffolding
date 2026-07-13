@@ -1,0 +1,1 @@
+export function FormSection({ title, fields }: { title:string; fields:string[] }) { return <section className="card"><h2>{title}</h2><div className="form-grid">{fields.map(f=><label key={f}>{f}<input placeholder={`${f} (placeholder)`} /></label>)}</div><p className="muted">Coming soon: this form will save to Supabase.</p></section>; }

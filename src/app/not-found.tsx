@@ -1,0 +1,2 @@
+import Link from "next/link"; import { EmptyState } from "@/components/ui/EmptyState"; import { PublicNav } from "@/components/navigation/PublicNav";
+export default function NotFound(){return <><PublicNav/><main className="container"><EmptyState title="Page not found" message="This TeachRoute page is not available yet or the URL is incorrect."/><Link className="button" href="/">Return home</Link></main></>}

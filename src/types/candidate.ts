@@ -1,0 +1,1 @@
+export interface CandidateProfile { id:string; name:string; nationality:string; currentLocation:string; qualifications:string[]; yearsExperience:number; preferredLocations:string[]; availability:string; languages:string[]; }

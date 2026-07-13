@@ -1,0 +1,2 @@
+import type { CandidateProfile } from "@/types";
+export function CandidateCard({ candidate }: { candidate: CandidateProfile }) { return <article className="card"><h3>{candidate.name}</h3><p>{candidate.nationality} · {candidate.currentLocation}</p><p>{candidate.yearsExperience} years experience</p><p>{candidate.qualifications.join(", ")}</p><p>Prefers: {candidate.preferredLocations.join(", ")}</p><button disabled>View profile</button></article>; }
